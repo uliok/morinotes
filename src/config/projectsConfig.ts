@@ -15,10 +15,5 @@ export const projectsConfig: ProjectsConfig = withUserConfig("projects", {
 			label: "Android",
 			icon: "material-symbols:android-rounded",
 		},
-		{
-			key: "reverse",
-			label: "Reverse",
-			icon: "material-symbols:terminal-rounded",
-		},
 	],
 });

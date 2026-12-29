@@ -28,14 +28,14 @@ export const projectsData: ProjectItem[] = [
 		year: "2026",
 	},
 	{
-		key: "fdsky-reverse",
-		title: "FdVoyeurism-Sky Reverse",
-		summary:
-			"FdVoyeurism-Sky 逆向工程：协议分析、授权流程研究与 LSPosed 模块。",
-		category: "reverse",
+		key: "skyfire",
+		title: "skyfire",
+		summary: "面向《光遇》的本地性能助手，使用 Kotlin 与 Jetpack Compose 构建。",
+		category: "android",
 		phase: "building",
-		technologies: ["JADX", "Frida", "LSPosed", "Kotlin"],
-		icon: "material-symbols:search-rounded",
+		technologies: ["Kotlin", "Jetpack Compose", "Android"],
+		icon: "material-symbols:apps-rounded",
+		repository: "https://github.com/sky-skyfire/skyfire",
 		year: "2026",
 	},
 ];

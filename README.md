@@ -36,7 +36,7 @@ pnpm new-post my-new-post
 
 ## 部署
 
-推送到 `main` 分支后，GitHub Actions 会自动构建并部署到 GitHub Pages（见 `.github/workflows/pages.yml`）。
+推送到 `main` 分支后，GitHub Actions 会自动构建并部署到 GitHub Pages（见 `.github/workflows/pages.yml`）。头像在构建前自动从 GitHub 头像同步（工作流里的 `Sync GitHub avatar` 步骤），每天也会定时重建一次。
 
 自定义域名为 `blog.morinotes.top`，DNS 为 CNAME 记录，指向 `uliok.github.io`。
 
