@@ -20,10 +20,5 @@ export const projectsConfig: ProjectsConfig = withUserConfig("projects", {
 			label: "Reverse",
 			icon: "material-symbols:terminal-rounded",
 		},
-		{
-			key: "linux",
-			label: "Linux",
-			icon: "material-symbols:dns-rounded",
-		},
 	],
 });

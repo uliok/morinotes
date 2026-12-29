@@ -38,17 +38,6 @@ export const projectsData: ProjectItem[] = [
 		icon: "material-symbols:search-rounded",
 		year: "2026",
 	},
-	{
-		key: "shorin-arch",
-		title: "shorin-arch",
-		summary: "自建的 Arch Linux 个人软件源，提供自己打包的工具与补丁。",
-		category: "linux",
-		phase: "shipped",
-		technologies: ["Arch Linux", "PKGBUILD", "Nginx"],
-		icon: "material-symbols:dns-rounded",
-		website: "https://repo.shorin.xyz",
-		year: "2026",
-	},
 ];
 
 /** 获取所有项目数据列表 */

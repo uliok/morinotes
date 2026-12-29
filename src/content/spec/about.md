@@ -7,7 +7,6 @@
 ## 在做的事
 
 - Android 逆向与内核漏洞研究
-- 自用的 Arch Linux 软件源 [repo.shorin.xyz](https://repo.shorin.xyz)
 - 偶尔写点小工具
 
 ## 这个博客

@@ -16,10 +16,5 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			icon: "fa7-brands:github",
 			url: "https://github.com/uliok",
 		},
-		{
-			name: "Arch Repo",
-			icon: "simple-icons:archlinux",
-			url: "https://repo.shorin.xyz",
-		},
 	],
 });
