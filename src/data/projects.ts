@@ -30,7 +30,7 @@ export const projectsData: ProjectItem[] = [
 	{
 		key: "skyfire",
 		title: "skyfire",
-		summary: "面向《光遇》的本地性能助手，使用 Kotlin 与 Jetpack Compose 构建。",
+		summary: "面向《光遇》的本地弹奏辅助，使用 Kotlin 与 Jetpack Compose 构建。",
 		category: "android",
 		phase: "building",
 		technologies: ["Kotlin", "Jetpack Compose", "Android"],
