@@ -1,6 +1,6 @@
 # 关于我
 
-你好，我是 **shorin**（GitHub 上的 [uliok](https://github.com/uliok)）。
+你好，我是 **momoily**（GitHub 上的 [uliok](https://github.com/uliok)）。
 
 喜欢折腾 Android 逆向和内核安全，偶尔打打包、玩玩光遇。
 

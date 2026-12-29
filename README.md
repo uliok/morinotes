@@ -1,6 +1,6 @@
 # Mori Notes
 
-shorin 的个人博客，基于 [Shirone](https://github.com/LyraVoid/Shirone) 主题（Astro 7 + Svelte 5 + Material 3 Expressive）搭建，通过 GitHub Pages 托管。
+momoily 的个人博客，基于 [Shirone](https://github.com/LyraVoid/Shirone) 主题（Astro 7 + Svelte 5 + Material 3 Expressive）搭建，通过 GitHub Pages 托管。
 
 - 站点：<https://blog.morinotes.top>
 - 主题文档：<https://docs.shirone.mysqil.com/>
@@ -42,4 +42,4 @@ pnpm new-post my-new-post
 
 ## 许可
 
-主题基于 MIT 许可（见 `LICENSE`），博客内容版权归 shorin 所有。
+主题基于 MIT 许可（见 `LICENSE`），博客内容版权归 momoily 所有。

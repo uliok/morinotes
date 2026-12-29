@@ -13,7 +13,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 	site: "https://blog.morinotes.top/",
 	base: "/",
 	title: "Mori Notes",
-	subtitle: "shorin 的个人博客",
+	subtitle: "momoily 的个人博客",
 	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
 	topAppBar: {
 		contentAlign: "center",

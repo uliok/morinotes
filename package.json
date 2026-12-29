@@ -2,9 +2,9 @@
 	"name": "morinotes-blog",
 	"type": "module",
 	"version": "1.0.0",
-	"description": "Mori Notes — shorin's personal blog, built with the Shirone theme",
+	"description": "Mori Notes — momoily's personal blog, built with the Shirone theme",
 	"license": "MIT",
-	"author": "shorin",
+	"author": "momoily",
 	"homepage": "https://blog.morinotes.top/",
 	"repository": {
 		"type": "git",

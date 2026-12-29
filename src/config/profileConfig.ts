@@ -7,7 +7,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  */
 export const profileConfig: ProfileConfig = withUserConfig("profile", {
 	avatar: "assets/images/avatar.webp",
-	name: "shorin",
+	name: "momoily",
 	drawerIllustration: "assets/images/drawer.png",
 	bio: "折腾 Android 逆向与内核，偶尔写点东西。",
 	links: [
